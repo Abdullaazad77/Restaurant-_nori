@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NORI | نوري سوشي</title><meta name="theme-color" content="#f8f6ef">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="display:none">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="filter" viewBox="0 0 24 24"><path d="M2 7h5m5 0h10M2 17h11m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+</svg>
+<header class="wrap">
+<button id="brand" aria-label="NORI"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="21" fill="#c43c30" stroke="none"/><path d="M0 28Q14 18 26 27T46 24M0 33Q12 23 25 32T46 29M1 38Q12 28 25 37T46 34" stroke="#f8f6ef" stroke-width="2.6"/></svg>NORI</button>
+<div class="tools">
+<button id="guide" aria-label="دليل السوشي / Guide"><svg><use href="#book"/></svg><span></span></button>
+<button id="find" aria-label="بحث / Search"><svg><use href="#search"/></svg></button>
+<button id="lang">EN</button>
+</div>
+</header>
+<div class="hero">
+<div class="art"><div class="sun"></div><img src="fuji.svg" alt=""><div class="mist"></div></div>
+<div class="wrap intro"><div class="overline">OMAKASE</div><h1></h1><p></p><button class="primary" id="plan"></button></div>
+<div class="petals" aria-hidden="true"></div>
+</div>
+<main class="wrap">
+<div class="heading"><h2></h2><button id="filters"><svg><use href="#filter"/></svg><span></span></button></div>
+<nav></nav>
+<div id="grid"></div>
+</main>
+<footer class="wrap"><button id="about"></button><small>NORI · BAGHDAD</small><a href="credits.html">Photos</a></footer>
+<dialog><button id="close" aria-label="إغلاق / Close">×</button><div id="panel"></div></dialog>
+<script src="app.js"></script>
+<script src="anti-inspect.js"></script></body></html>
